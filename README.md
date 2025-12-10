@@ -7,7 +7,7 @@ Follow the steps below to set up and run the project locally.
 ---
 ## 📥 Clone the Repository
 ```bash
-git clone https://github.com/dev/DocumentRAG.git
+git clone https://github.com/Bavan-M/DocumentRAG.git
 cd DocumentRAG
 ```
 ## 🧪 Create & Activate Virtual Environment
